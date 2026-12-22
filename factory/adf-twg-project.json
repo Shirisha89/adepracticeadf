@@ -1,0 +1,16 @@
+{
+	"name": "adf-twg-project",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "30aed983-72d7-4ff8-b190-7e2869bacbf0",
+		"tenantId": "a6882748-4997-46cd-b8f0-1e77a2e3f3dd"
+	}
+}

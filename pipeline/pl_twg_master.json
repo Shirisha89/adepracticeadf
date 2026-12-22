@@ -1,0 +1,51 @@
+{
+	"name": "pl_twg_master",
+	"properties": {
+		"activities": [
+			{
+				"name": "Wait_bronze",
+				"type": "Wait",
+				"dependsOn": [],
+				"userProperties": [],
+				"typeProperties": {
+					"waitTimeInSeconds": 1
+				}
+			},
+			{
+				"name": "Wait_silver",
+				"type": "Wait",
+				"dependsOn": [
+					{
+						"activity": "Wait_bronze",
+						"dependencyConditions": [
+							"Succeeded"
+						]
+					}
+				],
+				"userProperties": [],
+				"typeProperties": {
+					"waitTimeInSeconds": 1
+				}
+			},
+			{
+				"name": "Wait_gold",
+				"type": "Wait",
+				"dependsOn": [
+					{
+						"activity": "Wait_silver",
+						"dependencyConditions": [
+							"Succeeded"
+						]
+					}
+				],
+				"userProperties": [],
+				"typeProperties": {
+					"waitTimeInSeconds": 1
+				}
+			}
+		],
+		"annotations": [],
+		"lastPublishTime": "2026-12-22T11:43:54Z"
+	},
+	"type": "Microsoft.DataFactory/factories/pipelines"
+}
